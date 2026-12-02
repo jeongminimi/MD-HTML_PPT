@@ -178,7 +178,7 @@ erDiagram
 
 이 저장소는 GitHub Actions를 통해 `dist` 폴더를 GitHub Pages의 사이트 루트로 배포합니다. 따라서 배포된 주소에서 별도로 `dist/index.html`을 입력하지 않아도 `index.html`이 자동으로 열립니다.
 
-- 배포 주소: <https://jeongminimi.github.io/HTML_PPT/>
+- 배포 주소: <https://jeongminimi.github.io/MD-HTML_PPT/>
 - 트리거: `main` 브랜치에 push하거나 Actions에서 수동 실행
 - 배포 대상: `dist/`
 - 워크플로: [deploy-pages.yml](./.github/workflows/deploy-pages.yml)
